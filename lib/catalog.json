@@ -1,0 +1,1410 @@
+[
+  {
+    "id": "d87e43fb09d571249bb64da4d56f8b4d1f1d7b9feca42bea5f0f073a26f3cd60",
+    "type": "colorless",
+    "subtype": "basic",
+    "variation": null,
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "06fcdcbe1e4fd47490a48fcba5b7fdbdb6561e34b25270e37c2d976d035f7aec",
+    "type": "colorless",
+    "subtype": "basic",
+    "variation": "dark",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "528ca835491fc8b1ea519d0820f7db48e68f17c09f95d7ff1969405b5325875e",
+    "type": "colorless",
+    "subtype": "basic",
+    "variation": "ex",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "bbd23d46d35e0ba2e322a515601e763b286f897468037e1118faf9b9d996fdb7",
+    "type": "colorless",
+    "subtype": "basic",
+    "variation": "goldStar",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "51e3745d0d32066baed5b0ffa91032af7846682cb37a469d65aedb54c54c7f51",
+    "type": "colorless",
+    "subtype": "basic",
+    "variation": "light",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "c58b69505b3b49530ac63de53857c48c9dcf3a6dc5ae1ea9556283eaa616f0f4",
+    "type": "colorless",
+    "subtype": "lvX",
+    "variation": null,
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "70c6b3e61419a03c016a20075ea782c07633fa00a4ae0fb8c695997d6cdb7dc1",
+    "type": "colorless",
+    "subtype": "stage1",
+    "variation": null,
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "a1b1c025eb9e607b7f7c2779f4fd0c1aed5ea1a41cda5c25082298b908d7834d",
+    "type": "colorless",
+    "subtype": "stage1",
+    "variation": "dark",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "a19091cb6ca63045e35ee7bfb2dab8d4ed75795a7e4aa07c707e0eef5a11ee9a",
+    "type": "colorless",
+    "subtype": "stage1",
+    "variation": "ex",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "943c2f113461ba6c96d27afda0a946c645ccf41a16ffa90f7ad8af7e54ffd0c3",
+    "type": "colorless",
+    "subtype": "stage1",
+    "variation": "light",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "cafa15fda408c7af7eb74d5418a454afc430659e488866d380a88982c47f787d",
+    "type": "colorless",
+    "subtype": "stage2",
+    "variation": null,
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "ccc4c14a14e731b19c735d9510e8d5ad894c83c1a881b4941a225e9599a46767",
+    "type": "colorless",
+    "subtype": "stage2",
+    "variation": "dark",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "5d99bc8c585cb6ab64fe8081faac9a430889f043cf19d9ac88c0d84e47eaaae3",
+    "type": "colorless",
+    "subtype": "stage2",
+    "variation": "ex",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "a161dd5b2e5f10d20627ebc9f50f03bbb597b4093cd94986abc5a36e3d497251",
+    "type": "colorless",
+    "subtype": "stage2",
+    "variation": "light",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "1260bde856cdb881beb8aae5da6640336a1100ad748f3f5d6af2f02fec7ee894",
+    "type": "colorless",
+    "subtype": "v",
+    "variation": null,
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "d76c255b57b799c15456d97d3c0114538ac9704b723dba5affed5cc12ce42bb3",
+    "type": "colorless",
+    "subtype": "vstar",
+    "variation": null,
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "81c2bf640d95b83e557e0e4b65ab74ad977d6e8f23d028462ad6d50563d43bb8",
+    "type": "dark",
+    "subtype": "basic",
+    "variation": null,
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "70605852f2a822a678141f729291dd67dd18e41e4014fb1edab300e17bf38fb7",
+    "type": "dark",
+    "subtype": "basic",
+    "variation": "dark",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "2ddf4d676116a78acae48fe42cd5bf4c33918eb60983d0917e2d7461c80fe429",
+    "type": "dark",
+    "subtype": "basic",
+    "variation": "ex",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "cd6c94e7a71051966c5dc2993a42ee876b2b65edbf53ecf1a07f5ffe4e6c9301",
+    "type": "dark",
+    "subtype": "basic",
+    "variation": "goldStar",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "f45543cc33af94398aeaf65c9bcfd8c72c23117bc2e84ea8d4d98c7f981df89a",
+    "type": "dark",
+    "subtype": "basic",
+    "variation": "light",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "1ef8426f42d9abe86529f04a17f474f63b910c2c3d4eaeb46ac2f13fec2b2831",
+    "type": "dark",
+    "subtype": "lvX",
+    "variation": null,
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "f91e7d288c1f53689bff0f77ee80f28692de035a7e9546ae5aae88ba71a96a8c",
+    "type": "dark",
+    "subtype": "stage1",
+    "variation": null,
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "089121910fde7766489d8f3ce0d137958e9dbb1507059be177f2640fcd21d30b",
+    "type": "dark",
+    "subtype": "stage1",
+    "variation": "dark",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "846cd169205e6c9a1981fa14d8509a1af29883233dddc7427761f9bb3dfca817",
+    "type": "dark",
+    "subtype": "stage1",
+    "variation": "ex",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "2b53c5e800d0ad5aa316c338663e1851f3230e44fa9ba46582ed3f54386877e8",
+    "type": "dark",
+    "subtype": "stage1",
+    "variation": "light",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "d5b13bfdff82ba36260e113f5f44e1f54809569a0ad68d040a68f934d471f19b",
+    "type": "dark",
+    "subtype": "stage2",
+    "variation": null,
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "bd733efb193fc2358c67a54b89a871d01a85183564031398619c38b2aeb12fc2",
+    "type": "dark",
+    "subtype": "stage2",
+    "variation": "dark",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "b1f067e1c727a4e1fa674a47941d867ebe642e25d43f98121027a71f6fce7ae1",
+    "type": "dark",
+    "subtype": "stage2",
+    "variation": "ex",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "62d792ebb7052974cde72fe9b8db1d78641cb01568472662e48688d39101db30",
+    "type": "dark",
+    "subtype": "stage2",
+    "variation": "light",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "e3b39881a12e7f8c731195e301242c05c3abd3ee26dcc881bef813cc9ea48a0e",
+    "type": "dark",
+    "subtype": "v",
+    "variation": null,
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "37ecb837e154890e3cf9dfe70d5339b2ae13a4d10c0188525d89c260fa4249a3",
+    "type": "dark",
+    "subtype": "vstar",
+    "variation": null,
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "63b2d0c5f343bde0a98034a5f930d024b4746b9cbd785a5007356b846b30376f",
+    "type": "dragon",
+    "subtype": "basic",
+    "variation": null,
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "b95cd120ae2920dffacb5fd752721a4a62fe46f4442ce5e7ae458770c5f65afb",
+    "type": "dragon",
+    "subtype": "basic",
+    "variation": "dark",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "b8042a0c38adc71d5b3f90231da52673c1019cba7759bfa2ccd9f14e3d63f460",
+    "type": "dragon",
+    "subtype": "basic",
+    "variation": "ex",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "80d4ee62309086107b88a5d947a1083655af5170ef23c18fcf01e4234727f27e",
+    "type": "dragon",
+    "subtype": "basic",
+    "variation": "goldStar",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "22a0ed614c6f402c8c17dd28a38f07f228024fff43b20fab39e957758ceaa4aa",
+    "type": "dragon",
+    "subtype": "basic",
+    "variation": "light",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "de3722ffc1810da5acd8c3135fe3906ce6a4cf94863504f11790b8a2aff7a34c",
+    "type": "dragon",
+    "subtype": "lvX",
+    "variation": null,
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "e2a0c40679247746e23fdb2ff43449a1d2d2428bc1724298a37a889ee2e170aa",
+    "type": "dragon",
+    "subtype": "stage1",
+    "variation": null,
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "dcc0d3221ca6c62bf1bbc1bb554b4c0781634812e364fa7be60bebcb0df5615b",
+    "type": "dragon",
+    "subtype": "stage1",
+    "variation": "dark",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "e6c5712d3132a8a0c9887509bf5431019be7ff536e38d44ff76d0a1038ee5da9",
+    "type": "dragon",
+    "subtype": "stage1",
+    "variation": "ex",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "0e3a2883661293c0080d96e80138c87a5426f7bc8d6b7a34cd494df1899469a9",
+    "type": "dragon",
+    "subtype": "stage1",
+    "variation": "light",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "feee65bba8af77934bcf7c2c0f97198c52dfc1523f4475441e8042184d7901c7",
+    "type": "dragon",
+    "subtype": "stage2",
+    "variation": null,
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "8979121f801aa1f402051328310a1ee1e2b8441d738706a73cbfda0b8d16c012",
+    "type": "dragon",
+    "subtype": "stage2",
+    "variation": "dark",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "dd6e0f5d388f582acc2b4a85832d92478360d95b7f0b30267eb3203086ec1d99",
+    "type": "dragon",
+    "subtype": "stage2",
+    "variation": "ex",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "1c55583675473670d58b7df5e3716d0cce932a857969ac99f95ba1f02860dd50",
+    "type": "dragon",
+    "subtype": "stage2",
+    "variation": "light",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "10fdc051d0a23574b3192f26e32111ea66c016ecdebf062eb0d169147e12cda9",
+    "type": "dragon",
+    "subtype": "v",
+    "variation": null,
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "54f2b9e5b2493e72b9f8be8dde532c3f4eb7351c64e2e308907e6d0f64da0f9e",
+    "type": "dragon",
+    "subtype": "vstar",
+    "variation": null,
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "61a7044bedafb8efb7f634490d420483a8674a048a32f3566d94cd8a5d195d42",
+    "type": "fairy",
+    "subtype": "basic",
+    "variation": null,
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "b83ef787be1a918e437e041cbfecb059844730208a089960200efc32467817c6",
+    "type": "fairy",
+    "subtype": "basic",
+    "variation": "dark",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "2aca51279b0257b62046d4a16045b1f208791000062ec79a36c217a6f045b10f",
+    "type": "fairy",
+    "subtype": "basic",
+    "variation": "ex",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "a3220a0b713af3e0238dd81eb192ba0170c042cc79d08744306dc166edc89037",
+    "type": "fairy",
+    "subtype": "basic",
+    "variation": "goldStar",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "eae2913849a5f480b2d5bb17eeea78e15e92df22416cbc2062c04fca8e6c4dba",
+    "type": "fairy",
+    "subtype": "basic",
+    "variation": "light",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "73c37c41b8ae630eb3da9d3a821c96daa1b908c4a12c079882b2fe4bde171783",
+    "type": "fairy",
+    "subtype": "lvX",
+    "variation": null,
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "2e36ee1af86f358fc178010343d43265dd6aa4b69faa73b6aa8609cae92a53b9",
+    "type": "fairy",
+    "subtype": "stage1",
+    "variation": null,
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "c0768f6b0f98c804b0d4deb7a306f2f43d3ad49a09ba3ac774bccfa399674f8f",
+    "type": "fairy",
+    "subtype": "stage1",
+    "variation": "dark",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "b698e5c1043e5b81c3a827a662c46ce896f32c4b52d60d6be558d5cfee9ad2de",
+    "type": "fairy",
+    "subtype": "stage1",
+    "variation": "ex",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "7e6cded161e1a9d95434f73f3dbb121b9976c7d5381150253dbc099a538aa740",
+    "type": "fairy",
+    "subtype": "stage1",
+    "variation": "light",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "a1e3f241ef8460ef365e570d7549c2d4dc7420fbf89074e5d970ef39c4bc82c9",
+    "type": "fairy",
+    "subtype": "stage2",
+    "variation": null,
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "e0b72497017ae25758eda7d7097add9cfef43eb43b20db612df0aa46ae744de8",
+    "type": "fairy",
+    "subtype": "stage2",
+    "variation": "dark",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "2e66c2d59d4e1bfb46908281016e60754dbb503e05caa1b0ee9e5083f1c63c60",
+    "type": "fairy",
+    "subtype": "stage2",
+    "variation": "ex",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "d6f3108d1f3246f7a362844fd9f29d6a9e390d1ca22186033f83a7f095b1dc5a",
+    "type": "fairy",
+    "subtype": "stage2",
+    "variation": "light",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "5a54be36b1f787d78320d226ae2b85ad929a892aaebfa9408a977bc3c32f1ba9",
+    "type": "fairy",
+    "subtype": "v",
+    "variation": null,
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "bfb0ae52db4bd8dc281ac13b471073c13f48d727ca4c7d7097c8f544aff66f95",
+    "type": "fairy",
+    "subtype": "vstar",
+    "variation": null,
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "dabc00dc96ccab01dcaa6f1dd63647c45f03872b01a882aa2d708a723c7abcbc",
+    "type": "fighting",
+    "subtype": "basic",
+    "variation": null,
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "b064b3c0df4adcee003270488f7d96036e5f10bd1a452ff91bf266b3754e3806",
+    "type": "fighting",
+    "subtype": "basic",
+    "variation": "dark",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "62f4374c15f1255a14b4175f14a6d2162687ad346baeadb517252a83cfdec208",
+    "type": "fighting",
+    "subtype": "basic",
+    "variation": "ex",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "1267941dd5d85aaa4931b22830db4cb779d4373edbd581254a8157d8028f075a",
+    "type": "fighting",
+    "subtype": "basic",
+    "variation": "goldStar",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "2d10cf84793ea320b4e989a7f56efb45dd9da7bc1aae2069e91159951cab3360",
+    "type": "fighting",
+    "subtype": "basic",
+    "variation": "light",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "6e53a0ab18791fcf28b800d8c2e59843cb3a96241d8da4369befd95134c77b1e",
+    "type": "fighting",
+    "subtype": "lvX",
+    "variation": null,
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "e60f89ac85852b06698ce88416dea1785c7dde4a84e1d439d4978fc6b8ae6379",
+    "type": "fighting",
+    "subtype": "stage1",
+    "variation": null,
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "9b1ca474027ac9a779b49330843ad06a570726442986c31b558be5a5cbf465db",
+    "type": "fighting",
+    "subtype": "stage1",
+    "variation": "dark",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "05490f3e308cb737627f370d097aacf514819e14bc2bac00e312d655710e9ca9",
+    "type": "fighting",
+    "subtype": "stage1",
+    "variation": "ex",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "c83bad843e9a56853868f7ae699f7e3159b05286208ffa620a4908b8a158578b",
+    "type": "fighting",
+    "subtype": "stage1",
+    "variation": "light",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "661872487ebc39cc58a2530c10bccb8418c5938ed162c6086769e7d96a584861",
+    "type": "fighting",
+    "subtype": "stage2",
+    "variation": null,
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "4e262cf9976d8b63270aa25f5aec7d2f0ee8c4d2190f4201a3fb62a922827ec4",
+    "type": "fighting",
+    "subtype": "stage2",
+    "variation": "dark",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "d785e4242e492c0895a3fe07954422623fc40e9350d5bfb2885e526722ffc4ca",
+    "type": "fighting",
+    "subtype": "stage2",
+    "variation": "ex",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "4fcfc66dba9868e6f3d74ad4b7185d575103e7e4a87e70b94702c76c038977e0",
+    "type": "fighting",
+    "subtype": "stage2",
+    "variation": "light",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "7f20f87ab6436dd1e88731f17cdbd5b95257f143aa015403dea6138af476ef2e",
+    "type": "fighting",
+    "subtype": "v",
+    "variation": null,
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "142b70d961520031a24ee63ac3946317d510ec0d2f9b17f13f9632395bebb7df",
+    "type": "fighting",
+    "subtype": "vstar",
+    "variation": null,
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "0abd18dcca9274d82de0e11bb0cb14e06c8564dcef760236b3eec25a1552ec89",
+    "type": "fire",
+    "subtype": "basic",
+    "variation": null,
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "67a91884be83ce2cee2810ca237c46fbaa63dcab48f8ddbb95ca354d7379c91d",
+    "type": "fire",
+    "subtype": "basic",
+    "variation": "dark",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "d49705fa9ffa7e07c1ae7d8bc36c51d561ece6fecf8677741d453aedcae883f7",
+    "type": "fire",
+    "subtype": "basic",
+    "variation": "ex",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "bedbdce5d741369315c62781c89594c7a24d4d8b13dc4835e7dc0b799d27bded",
+    "type": "fire",
+    "subtype": "basic",
+    "variation": "goldStar",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "28004db96e485cd949cff71c7db87f59561cebb297dded61ce92acd73e47c7c8",
+    "type": "fire",
+    "subtype": "basic",
+    "variation": "light",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "1d7da9b4b8571548e761756bb72fb658759d506c754bdeee36626d07ae36dcb8",
+    "type": "fire",
+    "subtype": "lvX",
+    "variation": null,
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "860ec52fe4032ecd987413fdb5b3b98795078982b05267dbd19f37a45e879f85",
+    "type": "fire",
+    "subtype": "stage1",
+    "variation": null,
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "65e4c1378305165e5133d60bbf78a9a4229786638a8ecff7c063486d3b09e4cb",
+    "type": "fire",
+    "subtype": "stage1",
+    "variation": "dark",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "80640c8c512838b9d1ba880d147c33b34da82ba06a5306646054d80b0108c081",
+    "type": "fire",
+    "subtype": "stage1",
+    "variation": "ex",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "64b1655baa7c5e83508bd1bb2648d98945aa50df050fc26954e3ef7de5c2ae38",
+    "type": "fire",
+    "subtype": "stage1",
+    "variation": "light",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "88afc3431b46676465ba4f44b6f5b9bb23ddb26b7252bbbb8069a15d58726d71",
+    "type": "fire",
+    "subtype": "stage2",
+    "variation": null,
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "0cd8dc2fe163cf0f6f54ce6828f6b04879bc965005ea1a59a3a0a2867cd88636",
+    "type": "fire",
+    "subtype": "stage2",
+    "variation": "dark",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "61fac251484f7542fde293b340dbfafe41da74305df6eab920079327c9fc8842",
+    "type": "fire",
+    "subtype": "stage2",
+    "variation": "ex",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "2e2d5a1e6196fdf122dd8763507ec1b84540568ff010b61cdb305e874ecaaeb2",
+    "type": "fire",
+    "subtype": "stage2",
+    "variation": "light",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "f7283d3eccbf418a3256bf5774c8684085df5903db9dbf1ce73f452cf36539df",
+    "type": "fire",
+    "subtype": "v",
+    "variation": null,
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "009174f8d71c34d4f29ad828f7c0f255c2c96ff5d898e4dbe601256d8770f091",
+    "type": "fire",
+    "subtype": "vstar",
+    "variation": null,
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "f7944066a1353b20a0cd5f1a40e5cdd7c08c6c292101634171df3e1f24f0955a",
+    "type": "grass",
+    "subtype": "basic",
+    "variation": null,
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "a9e0549d7ae4fff45bd007991fa88510a1e7bcf5eb0523b8224799a491353b4c",
+    "type": "grass",
+    "subtype": "basic",
+    "variation": "dark",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "e9c0941e142d37e4f765bc6b66c7a200b69e359db385579047b0c6fdb21f7585",
+    "type": "grass",
+    "subtype": "basic",
+    "variation": "ex",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "3bafbaea5dd525b8b2b525b13884a7f77f659aab5e9ae7729de7a68dc517fb25",
+    "type": "grass",
+    "subtype": "basic",
+    "variation": "goldStar",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "8f39920a60774292f1876a9a8bfc083831d1704259491c16b7086ba434963774",
+    "type": "grass",
+    "subtype": "basic",
+    "variation": "light",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "cb0cbc8f397c7a346628c6fab3e6d6b953906dd2f2f38a4bbf107f4ae1903a1b",
+    "type": "grass",
+    "subtype": "lvX",
+    "variation": null,
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "e9e82e79cfc687635f60cf4e0a53839734f04bdca997d6163c3235e49b4a2766",
+    "type": "grass",
+    "subtype": "stage1",
+    "variation": null,
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "f8eb9e8fb9901deed56c06bc832808444f0d909672078bdb816c8d5d6e32313b",
+    "type": "grass",
+    "subtype": "stage1",
+    "variation": "dark",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "5b14c261bb08c770be81f5c4176dcc85b32270ac5337fded7313a4e34859729b",
+    "type": "grass",
+    "subtype": "stage1",
+    "variation": "ex",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "72fb9b08469f7b4f89fe5b3962ec337354a26df6b178916975baf5d5677df35c",
+    "type": "grass",
+    "subtype": "stage1",
+    "variation": "light",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "dc7669241cf3a747649694fc881240f475a17e7bb703778664d5f945d54919fe",
+    "type": "grass",
+    "subtype": "stage2",
+    "variation": null,
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "0150be9fc9e98f43457e991ce2af4c4c3a463be6de002d8c204b2bb12541cb08",
+    "type": "grass",
+    "subtype": "stage2",
+    "variation": "dark",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "9273f8551409a954acbbc9365e43b3ec226a6ef76b09457dac6b868aac105bbc",
+    "type": "grass",
+    "subtype": "stage2",
+    "variation": "ex",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "58877e6e7b0ef5e197cfa9f17344cdcbc5c00365e7fdcf7c74f41d83b6855509",
+    "type": "grass",
+    "subtype": "stage2",
+    "variation": "light",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "a645330ee7daa4daba137f76d647e314b3d9072111131e719154fe274e1ff627",
+    "type": "grass",
+    "subtype": "v",
+    "variation": null,
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "5b05400aed4145028cedd7de13aa0cf8ab269bda8ea58a06c0fb4c1bc65473d7",
+    "type": "grass",
+    "subtype": "vstar",
+    "variation": null,
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "a1e951eabcaa4b309f55ad9917081e2b07fe1a319d19029a510892951ee9f557",
+    "type": "lightning",
+    "subtype": "basic",
+    "variation": null,
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "c045c9841f5f6e5803c96987b1e9d9675a1a1301e924a6d4a7488ce5359e4cc7",
+    "type": "lightning",
+    "subtype": "basic",
+    "variation": "dark",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "87baab9dd625521bde4e590b8016f80ceebd53008404c0343332c9827edb6f76",
+    "type": "lightning",
+    "subtype": "basic",
+    "variation": "ex",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "4df6911119ea8172f7e9a17531d537a5db65f8447747edc6371c0fb9b3762826",
+    "type": "lightning",
+    "subtype": "basic",
+    "variation": "goldStar",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "8357f311fdbfaed42a7c2f0f6dbfd7a5fd719dc818edfe33d0e999a01aa28efb",
+    "type": "lightning",
+    "subtype": "basic",
+    "variation": "light",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "bd549befefabaaf974ebc5908a311821ea4047d4d66baeee87e45e954a5a00a9",
+    "type": "lightning",
+    "subtype": "lvX",
+    "variation": null,
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "96e95cfe204631eb5c3dc335f0f26f14aa7583256ea14a2c63463b1d6014942f",
+    "type": "lightning",
+    "subtype": "stage1",
+    "variation": null,
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "8dfab437bea5483c6e260fecb2e578d3e6b728429d7745db07c9bae851597d89",
+    "type": "lightning",
+    "subtype": "stage1",
+    "variation": "dark",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "eb5425488319c23d0af8c5178e4a7ca525e07655f6a16233d2c96e7edd5ce255",
+    "type": "lightning",
+    "subtype": "stage1",
+    "variation": "ex",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "fb59258ec57839d2e72ff0ee09b0a61aec889bee4f7f230ef088b9a6379a8c1b",
+    "type": "lightning",
+    "subtype": "stage1",
+    "variation": "light",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "49a38e9d9f26415b8a15c669f38a9b3d079d047171fca4dd29f335d7c7ca6993",
+    "type": "lightning",
+    "subtype": "stage2",
+    "variation": null,
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "303f392dc96f7c092245c5fdef78fd784a681eb27a8fe1af5e38c0fabf171b4d",
+    "type": "lightning",
+    "subtype": "stage2",
+    "variation": "dark",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "874787b786cc098303e94254e39af229dbc77f3a0415912bfcc46b65d6215a51",
+    "type": "lightning",
+    "subtype": "stage2",
+    "variation": "ex",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "25482971790c309abe9f4c611ad582806f4d9c463b67a695fcc0c72495ab5dcc",
+    "type": "lightning",
+    "subtype": "stage2",
+    "variation": "light",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "fdca05e1424eb6f7058e41fd743622c07d7b88e67318e48e515c799efb57ff65",
+    "type": "lightning",
+    "subtype": "v",
+    "variation": null,
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "9de94559b82de8de6e76df2e3a1db40f00f1316295521c06629b6cf29571f166",
+    "type": "lightning",
+    "subtype": "vstar",
+    "variation": null,
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "aa2712b1316ece3af9996b6155f97df97c80ff9cc5225694f5900ff05a3861ac",
+    "type": "metal",
+    "subtype": "basic",
+    "variation": null,
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "926599a72dbb02c52ab2286361bc608bf34e3a4588488741a3ee7f830c47a5d3",
+    "type": "metal",
+    "subtype": "basic",
+    "variation": "dark",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "4108c239795b83cf112376a977eb5eac2c5e8b7e96a2209da749ac05a678af73",
+    "type": "metal",
+    "subtype": "basic",
+    "variation": "ex",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "d7b5c37c63d487fc59c223aee867dbe1c367631043756af01908ef6d51eaaf55",
+    "type": "metal",
+    "subtype": "basic",
+    "variation": "goldStar",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "37cb639c68f3d9f2a3b20b4bfc31f0297a5fe0bc57810cde428dc829a2659d74",
+    "type": "metal",
+    "subtype": "basic",
+    "variation": "light",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "7db16087b3baa81d55e440fda1ab44763c3bf008b12af970ee482012f87733fb",
+    "type": "metal",
+    "subtype": "lvX",
+    "variation": null,
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "90157d14daa48b19bc479fbbfad4ffbd02999435146ca3ecc42b6142fee09dc4",
+    "type": "metal",
+    "subtype": "stage1",
+    "variation": null,
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "915b58c8b919d85e73c25d03f55d94a7de2b95b901fe8300f3daca33ac364290",
+    "type": "metal",
+    "subtype": "stage1",
+    "variation": "dark",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "081c46c9d61ac533aed6843fe94043b10739af94569f4587b5977046be8a96fd",
+    "type": "metal",
+    "subtype": "stage1",
+    "variation": "ex",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "c0542e583a489a6e1333ad8456a0eb803b0bd15df5ffdfdff6d14062da48018a",
+    "type": "metal",
+    "subtype": "stage1",
+    "variation": "light",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "9bc272b3f575363b9d88fabda13aa782dc0440a6612e85439c5e10f0ddff6655",
+    "type": "metal",
+    "subtype": "stage2",
+    "variation": null,
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "8ec4d1c1aa77993d6429c381771667d761f8ece9ae176eaf70477b48f7756d02",
+    "type": "metal",
+    "subtype": "stage2",
+    "variation": "dark",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "d9ff9398e350b8780b747322fe0fe8c737eb5e8a17b02fd9c92f1e06203cf38e",
+    "type": "metal",
+    "subtype": "stage2",
+    "variation": "ex",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "4372185789909db094a066e07fb9230e3fcd9a1650b22b8dff60a65ae475e4f2",
+    "type": "metal",
+    "subtype": "stage2",
+    "variation": "light",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "a8353bda69b7b5e95e60bb41846919ac489c6e9fb5076b48402d6ef3c4f684fe",
+    "type": "metal",
+    "subtype": "v",
+    "variation": null,
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "843fb7a630b64645fdc16ed54670a9959700c01d6c532b0083cf263a9ccb5071",
+    "type": "metal",
+    "subtype": "vstar",
+    "variation": null,
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "f8aa65849cfec7c5768bf791e0317278e7235443340c83f5127df619dce6bc4c",
+    "type": "psychic",
+    "subtype": "basic",
+    "variation": null,
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "07b88f8c67db6fdb39213efaabac3c32b059084c81e444322cf0225f7a4be8ac",
+    "type": "psychic",
+    "subtype": "basic",
+    "variation": "dark",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "489e18955fb2c179de6f2fbd4b41f97cb1feb9780ce17e1c5cf4297115ad8d8f",
+    "type": "psychic",
+    "subtype": "basic",
+    "variation": "ex",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "2dcf79344c55158033fd376ae11f17920df8cf603ad094b60a15e38ece31694e",
+    "type": "psychic",
+    "subtype": "basic",
+    "variation": "goldStar",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "165513ebbe7270e0f53de6ef873013dfc52295e14d1ee9acaa4f86b2deffd5d7",
+    "type": "psychic",
+    "subtype": "basic",
+    "variation": "light",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "392c3f4e185280b44e4562a92168d7235148a10333a67a34f64c944b524ef903",
+    "type": "psychic",
+    "subtype": "lvX",
+    "variation": null,
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "08678d453aff105d3b566bd1c23c64e5d374d19a36791438ec9f64340b02853d",
+    "type": "psychic",
+    "subtype": "stage1",
+    "variation": null,
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "fba30358335f27d240c572927ad0edfcfc5282f063ad9ce8cf627705380465f5",
+    "type": "psychic",
+    "subtype": "stage1",
+    "variation": "dark",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "469f8c073bb76b9a1b2a5294c422e008921339b7577700eef2a92d8b3b1f093a",
+    "type": "psychic",
+    "subtype": "stage1",
+    "variation": "ex",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "cd78ab405b962931a9c66e098543948a028b5420104a7ac2388af73ee0f0d3ca",
+    "type": "psychic",
+    "subtype": "stage1",
+    "variation": "light",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "cdbb3089d70411797d43dd7c864f4960f83e8ea0fb970e39ac6e4102176ce543",
+    "type": "psychic",
+    "subtype": "stage2",
+    "variation": null,
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "f8c91505ca42d69891d89a494e51c2d879ec358c4cf45517404c08f7fecdb849",
+    "type": "psychic",
+    "subtype": "stage2",
+    "variation": "dark",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "66c06955f4cf42092dc75a9de41f2d862edd86c42568503bb0a9c6bb20391648",
+    "type": "psychic",
+    "subtype": "stage2",
+    "variation": "ex",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "7f01fe0358a26d75c0635500cd348ea03aced359f492fe5213b56114adfbb005",
+    "type": "psychic",
+    "subtype": "stage2",
+    "variation": "light",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "2c6c87e7a75734fbb73677e480c5392c785bd61c80140ef33fdd5f3d06551377",
+    "type": "psychic",
+    "subtype": "v",
+    "variation": null,
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "ac1a3399576ad8b656f535b81f462d3c3eb4e56782012410a4f262d4d6961396",
+    "type": "psychic",
+    "subtype": "vstar",
+    "variation": null,
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "91ab3b4d440ae8b8dd98f3d4c17b0d51ceeabd19a1381a9f1e9fb0d10ee4ecca",
+    "type": "water",
+    "subtype": "basic",
+    "variation": null,
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "46caddb29279fe1a11974064c1681a4e6e01dfecbcdfff9ac9141968288668fc",
+    "type": "water",
+    "subtype": "basic",
+    "variation": "dark",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "d452d3aaa02face7cf60fe82f85407167b04daaaa883e1dcd58c806641b5e13b",
+    "type": "water",
+    "subtype": "basic",
+    "variation": "ex",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "4df0d83fa054d34d1961c2a15150381b4b102a3782a018cf686976685f781ef6",
+    "type": "water",
+    "subtype": "basic",
+    "variation": "goldStar",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "04f7211c26d8c4976f933e026098945d0c8637a1b819648655bb697141c6dede",
+    "type": "water",
+    "subtype": "basic",
+    "variation": "light",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "dfc54a181416933109c32e2ed8d9b6d833ebbc2fafa8948c44e17ae1d8428a91",
+    "type": "water",
+    "subtype": "lvX",
+    "variation": null,
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "61a6c9897d5fca7d7c7b5d05aa51ff322b1c6d1e5ad9ef4714cb32d5c0524698",
+    "type": "water",
+    "subtype": "stage1",
+    "variation": null,
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "0daf71fae29bdccb9582a428fb3043fe423712301887628eb1e17c7754cb5739",
+    "type": "water",
+    "subtype": "stage1",
+    "variation": "dark",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "b0607dfe6e628422519a635799113c8f15378e88fd6dc900da68c878bf7620c3",
+    "type": "water",
+    "subtype": "stage1",
+    "variation": "ex",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "3d379773693d41097888bdeac362ea8cb235d5249c652408aeaf338020d97cd1",
+    "type": "water",
+    "subtype": "stage1",
+    "variation": "light",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "38f59767520974082053c00f5e4b7ece693dd7292eee68ffc7a2fa8e21e07e93",
+    "type": "water",
+    "subtype": "stage2",
+    "variation": null,
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "4a1749150e240faef62577ff4bfe225ec1f61dd7b44ecc211906436f3e0c2926",
+    "type": "water",
+    "subtype": "stage2",
+    "variation": "dark",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "cbc37445f4add7f5db20364bc1f95272f63b88fb9a717625ac0015b826dbb4ec",
+    "type": "water",
+    "subtype": "stage2",
+    "variation": "ex",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "0b31dc29bfad639c8d84cceb1eee637aa689e6b39a6c49da366f8055ee9fa8cb",
+    "type": "water",
+    "subtype": "stage2",
+    "variation": "light",
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "a407d0cd5179d3fc929eba81942c85b613e7be59f4ededd491d0a0e26175209e",
+    "type": "water",
+    "subtype": "v",
+    "variation": null,
+    "width": 747,
+    "height": 1038
+  },
+  {
+    "id": "66d64b2c23ed07cb55dd562e338a7a88d6be6a1175c2a91ac8958a12c87f06d4",
+    "type": "water",
+    "subtype": "vstar",
+    "variation": null,
+    "width": 747,
+    "height": 1038
+  }
+]
